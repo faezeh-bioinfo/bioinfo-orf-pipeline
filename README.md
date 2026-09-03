@@ -92,4 +92,4 @@ Dockerize the pipeline for reproducibility.
 
 Faezeh Rahi
 
-Biotechnology student & bioinformatics enthusiast
+Biotechnology student 
